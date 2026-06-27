@@ -1,0 +1,4 @@
+train
+.\data\Marmousi_Slice20\seismic1.npy+.\data\Marmousi_Slice20\vmodel1.npy+.\data\Marmousi_Slice20\rtm1.npy+.\data\Marmousi_Slice20\lvmodel1.npy
+test
+.\data\Marmousi_Slice20\seismic1.npy+.\data\Marmousi_Slice20\vmodel1.npy+.\data\Marmousi_Slice20\rtm1.npy+.\data\Marmousi_Slice20\lvmodel1.npy
